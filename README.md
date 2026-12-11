@@ -1194,6 +1194,7 @@ You can contribute by:
 ## 👨‍💻 Author
 
 **Hazrat Ali**  
+
 Software Engineer | Full-Stack Developer | Backend Engineering Enthusiast | AI/ML Researcher
 
 - GitHub: [@Hazrat-Ali9](https://github.com/Hazrat-Ali9)
